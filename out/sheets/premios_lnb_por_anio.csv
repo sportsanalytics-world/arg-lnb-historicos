@@ -1,0 +1,413 @@
+ano,premio,jugador,club
+1985,MVP FINAL,Sebastián Uranga,Ferro Carril Oeste
+1986,MVP FINAL,Michael Schlegel,Ferro Carril Oeste
+1987,MVP FINAL,Héctor Campana,Atenas(Córdoba)
+1988,MVP FINAL,Carlos Cerutti,Atenas(Córdoba)
+1989,MVP SERIE REGULAR,Héctor Campana,River Plate
+1989,MVP FINAL,James Thomas,Ferro Carril Oeste
+1989,REVELACIÓN,Juan Espil,Estudiantes(Bahía Blanca)
+1989,ENTRENADOR,León Najnudel,Ferro Carril Oeste
+1990,MVP SERIE REGULAR,Héctor Campana,River Plate
+1990,MVP FINAL,Marcelo Milanesio,Atenas(Córdoba)
+1990,REVELACIÓN,Alejandro Montecchia,Sport Club(Cañada de Gómez)
+1990,ENTRENADOR,Miguel Volcán Sánchez,Echagüe(Paraná)
+1990-1991,MVP SERIE REGULAR,Héctor Campana,GEPU(San Luis)
+1990-1991,MVP FINAL,Héctor Campana,GEPU(San Luis)
+1990-1991,EXTRANJERO,Clarence Hanley,Sport Club(Cañada de Gómez)
+1990-1991,SEXTO HOMBRE,Edgard Merchant,GEPU(San Luis)
+1990-1991,REVELACIÓN,Horacio Beigier,Boca Juniors
+1990-1991,ENTRENADOR,Julio Lamas,Sport Club(Cañada de Gómez)
+1990-1991,ARBITRO,Alberto García,-
+1991-1992,MVP SERIE REGULAR,Marcelo Milanesio,Atenas(Córdoba)
+1991-1992,MVP FINAL,Héctor Campana,Atenas(Córdoba)
+1991-1992,EXTRANJERO,Carey Scurry,GEPU(San Luis)
+1991-1992,SEXTO HOMBRE,Germán Filloy,Atenas(Córdoba)
+1991-1992,REVELACIÓN,Mauricio Hedman,Sport Club(Cañada de Gómez)
+1991-1992,ENTRENADOR,Oscar Sánchez,Quilmes(Mar del Plata)
+1991-1992,ARBITRO,Alberto García,-
+1992-1993,MVP SERIE REGULAR,Juan Espil,GEPU(San Luis)
+1992-1993,MVP FINAL,Juan Espil,GEPU(San Luis)
+1992-1993,EXTRANJERO,Horacio López,Ferro Carril Oeste
+1992-1993,SEXTO HOMBRE,Eduardo Dominé,Quilmes(Mar del Plata)
+1992-1993,REVELACIÓN,Daniel Farabello,Sport Club(Cañada de Gómez)
+1992-1993,ENTRENADOR,Sergio Hernández,Sport Club(Cañada de Gómez)
+1992-1993,ARBITRO,Alberto García,-
+1993-1994,MVP SERIE REGULAR,Marcelo Milanesio,Atenas(Córdoba)
+1993-1994,MVP FINAL,Esteban De la Fuente,Peñarol(Mar del Plata)
+1993-1994,EXTRANJERO,Jervis Cole,Atenas(Córdoba)
+1993-1994,SEXTO HOMBRE,Ernesto Michel,Atenas(Córdoba)
+1993-1994,REVELACIÓN,Leopoldo Ruíz Moreno,Deportivo Roca
+1993-1994,ENTRENADOR,Mario Guzmán,Independiente(General Pico)
+1993-1994,ARBITRO,Jorge Rubinsztein,-
+1994-1995,MVP SERIE REGULAR,Esteban De la Fuente,Independiente(General Pico)
+1994-1995,MVP FINAL,Esteban De la Fuente,Independiente(General Pico)
+1994-1995,EXTRANJERO,Melvin Johnson,Independiente(General Pico)
+1994-1995,SEXTO HOMBRE,Jorge Racca,Olimpia(Venado Tuerto)
+1994-1995,REVELACIÓN,Fabricio Oberto,Atenas(Córdoba)
+1994-1995,ENTRENADOR,Mario Guzmán,Independiente(General Pico)
+1994-1995,ENTRENADOR,Pablo Coleffi,Atenas(Córdoba)
+1994-1995,ARBITRO,Jorge Rubinsztein,-
+1995-1996,MVP SERIE REGULAR,Jorge Racca,Olimpia(Venado Tuerto)
+1995-1996,MVP FINAL,Jorge Racca,Olimpia(Venado Tuerto)
+1995-1996,EXTRANJERO,Michael Wilson,Olimpia(Venado Tuerto)
+1995-1996,SEXTO HOMBRE,Leopoldo Ruíz Moreno,Atenas(Córdoba)
+1995-1996,REVELACIÓN,Emanuel Ginóbili,Andino(La Rioja)
+1995-1996,MAYOR PROGRESO,Marcos Nóbile,Atenas(Córdoba)
+1995-1996,ENTRENADOR,Horacio Seguí,Olimpia(Venado Tuerto)
+1995-1996,ARBITRO,Jorge Rubinsztein,-
+1996-1997,MVP SERIE REGULAR,Jorge Racca,Olimpia(Venado Tuerto)
+1996-1997,MVP FINAL,Byron Wilson,Boca Juniors
+1996-1997,EXTRANJERO,Jerome Mincy,Boca Juniors
+1996-1997,SEXTO HOMBRE,Fabricio Oberto,Atenas(Córdoba)
+1996-1997,REVELACIÓN,Luciano Masieri,Obras Sanitarias
+1996-1997,MAYOR PROGRESO,Mauricio Beltremella,Ferro Carril Oeste
+1996-1997,ENTRENADOR,Julio Lamas,Boca Juniors
+1996-1997,ARBITRO,Raúl Chaves,-
+1997-1998,MVP SERIE REGULAR,Fabricio Oberto,Atenas(Córdoba)
+1997-1998,MVP FINAL,Fabricio Oberto,Atenas(Córdoba)
+1997-1998,EXTRANJERO,Byron Wilson,Deportivo Roca
+1997-1998,SEXTO HOMBRE,Leandro Palladino,Atenas(Córdoba)
+1997-1998,REVELACIÓN,Pablo Albertinazzi,Deportivo Roca
+1997-1998,MAYOR PROGRESO,Emanuel Ginóbili,Estudiantes(Bahía Blanca)
+1997-1998,ENTRENADOR,Daniel Rodríguez,Estudiantes(Bahía Blanca)
+1997-1998,ARBITRO,Raúl Chaves,-
+1998-1999,MVP SERIE REGULAR,Héctor Campana,Atenas(Córdoba)
+1998-1999,MVP FINAL,Diego Osella,Atenas(Córdoba)
+1998-1999,EXTRANJERO,Corey Allen,Pico Fútbol Club
+1998-1999,SEXTO HOMBRE,Andrés Nocioni,Independiente(General Pico)
+1998-1999,SEXTO HOMBRE,Leandro Palladino,Atenas(Córdoba)
+1998-1999,REVELACIÓN,Walter Herrmann,Olimpia(Venado Tuerto)
+1998-1999,MAYOR PROGRESO,Pablo Prigioni,Obras Sanitarias
+1998-1999,ENTRENADOR,Enrique Tolcachier,Ferro Carril Oeste
+1998-1999,ARBITRO,Raúl Chaves,-
+1999-2000,MVP SERIE REGULAR,Rubén Wolkowyski,Estudiantes(Olavarría)
+1999-2000,MVP FINAL,Rubén Wolkowyski,Estudiantes(Olavarría)
+1999-2000,EXTRANJERO,JJ Eubanks,Estudiantes(Olavarría)
+1999-2000,SEXTO HOMBRE,Leandro Palladino,Atenas(Córdoba)
+1999-2000,REVELACIÓN,Mauricio Pedemonte,Independiente(General Pico)
+1999-2000,MAYOR PROGRESO,Mariano Cerutti,Libertad(Sunchales)
+1999-2000,ENTRENADOR,Rubén Magnano,Boca Juniors
+1999-2000,ARBITRO,Raúl Chaves,-
+2000-2001,MVP SERIE REGULAR,Walter Herrmann,Atenas(Córdoba)
+2000-2001,MVP FINAL,Byron Wilson,Estudiantes(Olavarría)
+2000-2001,EXTRANJERO,Joe Bunn,Peñarol(Mar del Plata)
+2000-2001,SEXTO HOMBRE,Víctor Baldo,Estudiantes(Olavarría)
+2000-2001,REVELACIÓN,Paolo Quinteros,Estudiantes(Olavarría)
+2000-2001,MAYOR PROGRESO,Federico Kammerichs,Ferro Carril Oeste
+2000-2001,ENTRENADOR,Sergio Hernández,Estudiantes(Olavarría)
+2000-2001,ARBITRO,Raúl Chaves,-
+2001-2002,MVP SERIE REGULAR,Daniel Farabello,Quilmes(Mar del Plata)
+2001-2002,MVP FINAL,Walter Herrmann,Atenas(Córdoba)
+2001-2002,EXTRANJERO,Ben Ebong,Quilmes(Mar del Plata)
+2001-2002,SEXTO HOMBRE,Pablo Gil,Quilmes(Mar del Plata)
+2001-2002,REVELACIÓN,Javier Bulfoni,Gimnasia(La Plata)
+2001-2002,MAYOR PROGRESO,Diego Prego,Estudiantes(Bahía Blanca)
+2001-2002,ENTRENADOR,Sergio Hernández,Estudiantes(Olavarría)
+2001-2002,ARBITRO,Raúl Chaves,-
+2002-2003,MVP SERIE REGULAR,Diego Lo Grippo,Atenas(Córdoba)
+2002-2003,MVP FINAL,Diego Lo Grippo,Atenas(Córdoba)
+2002-2003,EXTRANJERO,Lázaro Borrell,Obras Sanitarias
+2002-2003,SEXTO HOMBRE,Diego Prego,Boca Juniors
+2002-2003,REVELACIÓN,Juan Pedro Gutiérrez,Obras Sanitarias
+2002-2003,MAYOR PROGRESO,Julio Mázzaro,Estudiantes(Olavarría)
+2002-2003,ENTRENADOR,Carlos Bualó,Pico Fútbol Club
+2002-2003,ARBITRO,Pablo Estévez,-
+2003-2004,MVP SERIE REGULAR,Facundo Sucatzky,
+2003-2004,MVP FINAL,Byron Wilson,Boca Juniors
+2003-2004,EXTRANJERO,Josh Pittman,Atenas(Córdoba)
+2003-2004,SEXTO HOMBRE,Matías Sandes,Boca Juniors
+2003-2004,REVELACIÓN,Juan Pablo Figueroa,Atenas(Córdoba)
+2003-2004,MAYOR PROGRESO,Fernando Funes,Atenas(Córdoba)
+2003-2004,ENTRENADOR,Gonzalo García,Gimnasia(La Plata)
+2003-2004,ARBITRO,Pablo Estévez,-
+2004-2005,MVP SERIE REGULAR,Leonardo Gutiérrez,Ben Hur(Rafaela)
+2004-2005,MVP FINAL,Leonardo Gutiérrez,Ben Hur(Rafaela)
+2004-2005,EXTRANJERO,Sherrell Ford,Peñarol(Mar del Plata)
+2004-2005,SEXTO HOMBRE,Matías Sandes,Boca Juniors
+2004-2005,QUINTETO IDEAL,Sebastián Rodríguez,Peñarol(Mar del Plata)
+2004-2005,QUINTETO IDEAL,Paolo Quinteros,Boca Juniors
+2004-2005,QUINTETO IDEAL,Matías Sandes,Boca Juniors
+2004-2005,QUINTETO IDEAL,Leonardo Gutiérrez,Ben Hur(Rafaela)
+2004-2005,QUINTETO IDEAL,Chuckie Robinson,Argentino(Junín)
+2004-2005,REVELACIÓN,Facundo Venturini,Gimnasia(La Plata)
+2004-2005,MAYOR PROGRESO,Diego García,Ben Hur(Rafaela)
+2004-2005,ENTRENADOR,Julio Lamas,Ben Hur(Rafaela)
+2004-2005,ARBITRO,Pablo Estévez,-
+2005-2006,MVP SERIE REGULAR,Leonardo Gutiérrez,Ben Hur(Rafaela)
+2005-2006,MVP FINAL,Gabriel Cocha,Gimnasia(Comodoro Rivadavia)
+2005-2006,EXTRANJERO,Antonio García,Estudiantes(Olavarría)
+2005-2006,SEXTO HOMBRE,Walter Storani,Ben Hur(Rafaela)
+2005-2006,QUINTETO IDEAL,Sebastián Ginóbili,Libertad(Sunchales)
+2005-2006,QUINTETO IDEAL,Paolo Quinteros,Boca Juniors
+2005-2006,QUINTETO IDEAL,Ramzee Stanton,Ben Hur(Rafaela)
+2005-2006,QUINTETO IDEAL,Leonardo Gutiérrez,Ben Hur(Rafaela)
+2005-2006,QUINTETO IDEAL,Antonio García,Estudiantes(Olavarría)
+2005-2006,REVELACIÓN,Agustín Carabajal,Ciclista(Junín)
+2005-2006,MAYOR PROGRESO,Pedro Calderón,Quilmes(Mar del Plata)
+2005-2006,ENTRENADOR,Julio Lamas,Ben Hur(Rafaela)
+2005-2006,ARBITRO,Pablo Estévez,-
+2005-2006,DIRIGENCIA,-,Regatas(Corrientes)
+2006-2007,MVP SERIE REGULAR,Gabriel Mikulas,Peñarol(Mar del Plata)
+2006-2007,MVP FINAL,Leonardo Gutiérrez,Boca Juniors
+2006-2007,EXTRANJERO,Jason Osborne,Peñarol(Mar del Plata)
+2006-2007,SEXTO HOMBRE,Luis Cequeira,Boca Juniors
+2006-2007,QUINTETO IDEAL,Sebastián Rodríguez,Peñarol(Mar del Plata)
+2006-2007,QUINTETO IDEAL,Diego García,Regatas(Corrientes)
+2006-2007,QUINTETO IDEAL,Josh Pittman,Peñarol(Mar del Plata)
+2006-2007,QUINTETO IDEAL,Jason Osborne,Peñarol(Mar del Plata)
+2006-2007,QUINTETO IDEAL,Antonio García,Estudiantes(Olavarría)
+2006-2007,REVELACIÓN,Alejandro Zilli,Sionista(Paraná)
+2006-2007,MAYOR PROGRESO,Mariano Byró,Sionista(Paraná)
+2006-2007,ENTRENADOR,Julio Lamas,Ben Hur(Rafaela)
+2006-2007,ARBITRO,Pablo Estévez,-
+2006-2007,DIRIGENCIA,-,Sionista(Paraná)
+2006-2007,DIRIGENCIA,-,Libertad(Sunchales)
+2007-2008,MVP SERIE REGULAR,Leonardo Gutiérrez,Boca Juniors
+2007-2008,MVP FINAL,Laron Profit,Libertad(Sunchales)
+2007-2008,EXTRANJERO,Robert Battle,Libertad(Sunchales)
+2007-2008,SEXTO HOMBRE,Marcos Saglietti,Libertad(Sunchales)
+2007-2008,QUINTETO IDEAL,Javier Martínez,Regatas(Corrientes)
+2007-2008,QUINTETO IDEAL,Sebastián Acosta,Atenas(Córdoba)
+2007-2008,QUINTETO IDEAL,Cleotis Brown,Quimsa(Santiago del Estero)
+2007-2008,QUINTETO IDEAL,Leonardo Gutiérrez,Boca Juniors
+2007-2008,QUINTETO IDEAL,Robert Battle,Libertad(Sunchales)
+2007-2008,REVELACIÓN,Federico Ferrini,El Nacional Monte Hermoso
+2007-2008,MAYOR PROGRESO,Marcos Saglietti,Libertad(Sunchales)
+2007-2008,ENTRENADOR,Julio Lamas,Libertad(Sunchales)
+2007-2008,ARBITRO,Pablo Estévez,-
+2007-2008,DIRIGENCIA,-,Regatas(Corrientes)
+2008-2009,MVP SERIE REGULAR,Román González,Peñarol(Mar del Plata)
+2008-2009,MVP FINAL,Andre Laws,Atenas(Córdoba)
+2008-2009,EXTRANJERO,David Jackson,Peñarol(Mar del Plata)
+2008-2009,SEXTO HOMBRE,Juan Pablo Figueroa,Atenas(Córdoba)
+2008-2009,QUINTETO IDEAL,Juan Pablo Cantero,Sionista(Paraná)
+2008-2009,QUINTETO IDEAL,David Jackson,Peñarol(Mar del Plata)
+2008-2009,QUINTETO IDEAL,Juan Manuel Locatelli,Atenas(Córdoba)
+2008-2009,QUINTETO IDEAL,Federico Kammerichs,Regatas(Corrientes)
+2008-2009,QUINTETO IDEAL,Román González,Peñarol(Mar del Plata)
+2008-2009,REVELACIÓN,Germán Sciutto,Gimnasia(Comodoro Rivadavia)
+2008-2009,MAYOR PROGRESO,Juan Pablo Cantero,Sionista(Paraná)
+2008-2009,ENTRENADOR,Nicolás Casalanguida,Gimnasia(Comodoro Rivadavia)
+2008-2009,ARBITRO,Pablo Estévez,-
+2008-2009,DIRIGENCIA,-,Sionista(Paraná)
+2009-2010,MVP SERIE REGULAR,Leonardo Gutiérrez,Peñarol(Mar del Plata)
+2009-2010,MVP FINAL,Leonardo Gutiérrez,Peñarol(Mar del Plata)
+2009-2010,EXTRANJERO,David Jackson,La Unión(Formosa)
+2009-2010,SEXTO HOMBRE,Juan Pablo Cantero,Atenas(Córdoba)
+2009-2010,QUINTETO IDEAL,Juan Pablo Figueroa,Atenas(Córdoba)
+2009-2010,QUINTETO IDEAL,David Jackson,La Unión(Formosa)
+2009-2010,QUINTETO IDEAL,Juan Manuel Locatelli,Atenas(Córdoba)
+2009-2010,QUINTETO IDEAL,Leonardo Gutiérrez,Peñarol(Mar del Plata)
+2009-2010,QUINTETO IDEAL,Román González,Quimsa(Santiago del Estero)
+2009-2010,REVELACIÓN,Facundo Campazzo,Peñarol(Mar del Plata)
+2009-2010,MAYOR PROGRESO,Leonel Schattmann,Unión(Sunchales)
+2009-2010,ENTRENADOR,Sergio Hernández,Peñarol(Mar del Plata)
+2009-2010,ARBITRO,Pablo Estévez,-
+2009-2010,DIRIGENCIA,-,Peñarol(Mar del Plata)
+2010-2011,MVP SERIE REGULAR,Juan Pedro Gutiérrez,Obras Sanitarias
+2010-2011,MVP FINAL,Leonardo Gutiérrez,Peñarol(Mar del Plata)
+2010-2011,EXTRANJERO,David Jackson,La Unión(Formosa)
+2010-2011,SEXTO HOMBRE,Juan Espil,Estudiantes(Bahía Blanca)
+2010-2011,QUINTETO IDEAL,Juan Ignacio Sánchez,Estudiantes(Bahía Blanca)
+2010-2011,QUINTETO IDEAL,David Jackson,La Unión(Formosa)
+2010-2011,QUINTETO IDEAL,Alex Galindo,Libertad(Sunchales)
+2010-2011,QUINTETO IDEAL,Federico Kammerichs,Regatas(Corrientes)
+2010-2011,QUINTETO IDEAL,Juan Pedro Gutiérrez,Obras Sanitarias
+2010-2011,REVELACIÓN,Miguel Gerlero,Atenas(Córdoba)
+2010-2011,MAYOR PROGRESO,Alexis Elsener,Obras Sanitarias
+2010-2011,ENTRENADOR,Julio Lamas,Obras Sanitarias
+2010-2011,ARBITRO,Pablo Estévez,-
+2010-2011,DIRIGENCIA,-,Estudiantes(Bahía Blanca)
+2011-2012,MVP SERIE REGULAR,Juan Pedro Gutiérrez,Obras Sanitarias
+2011-2012,MVP FINAL,Facundo Campazzo,Peñarol(Mar del Plata)
+2011-2012,EXTRANJERO,Robert Battle,Libertad(Sunchales)
+2011-2012,SEXTO HOMBRE,Tyler Field,Obras Sanitarias
+2011-2012,REVELACIÓN,Alejandro Konsztadt,Obras Sanitarias
+2011-2012,MAYOR PROGRESO,Facundo Campazzo,Peñarol(Mar del Plata)
+2011-2012,QUINTETO IDEAL,Facundo Campazzo,Peñarol(Mar del Plata)
+2011-2012,QUINTETO IDEAL,Joseph Smith,La Unión(Formosa)
+2011-2012,QUINTETO IDEAL,Tony Washam,Obras Sanitarias
+2011-2012,QUINTETO IDEAL,Leonardo Gutiérrez,Peñarol(Mar del Plata)
+2011-2012,QUINTETO IDEAL,Juan Pedro Gutiérrez,Obras Sanitarias
+2011-2012,ENTRENADOR,Silvio Santander,Lanús
+2011-2012,ARBITRO,Fernando Sampietro,-
+2011-2012,DIRIGENCIA,-,Estudiantes(Bahía Blanca)
+2012-2013,MVP SERIE REGULAR,Paolo Quinteros,Regatas(Corrientes)
+2012-2013,MVP FINAL,Paolo Quinteros,Regatas(Corrientes)
+2012-2013,EXTRANJERO,Darren Phillip,Unión Progresista(Villa Angela)
+2012-2013,NACIONAL,Paolo Quinteros,Regatas(Corrientes)
+2012-2013,SEXTO HOMBRE,Nicolás Romano,Regatas(Corrientes)
+2012-2013,QUINTETO IDEAL,Facundo Campazzo,Peñarol(Mar del Plata)
+2012-2013,QUINTETO IDEAL,Paolo Quinteros,Regatas(Corrientes)
+2012-2013,QUINTETO IDEAL,Marcos Mata,Peñarol(Mar del Plata)
+2012-2013,QUINTETO IDEAL,John De Groat,Boca Juniors
+2012-2013,QUINTETO IDEAL,Daniel Santiago,Boca Juniors
+2012-2013,REVELACIÓN,Federico Van Lacke,Boca Juniors
+2012-2013,MAYOR PROGRESO,Adrián Boccia,Lanús
+2012-2013,ENTRENADOR,Adrián Capelli,Argentino(Junín)
+2012-2013,ARBITRO,Fernando Sampietro,-
+2012-2013,DIRIGENCIA,-,Estudiantes(Bahía Blanca)
+2013-2014,MVP SERIE REGULAR,Walter Herrmann,Atenas(Córdoba)
+2013-2014,MVP FINAL,Facundo Campazzo,Peñarol(Mar del Plata)
+2013-2014,EXTRANJERO,Walter Baxley,Quilmes(Mar del Plata)
+2013-2014,NACIONAL,Walter Herrmann,Atenas(Córdoba)
+2013-2014,SEXTO HOMBRE,Marcos Delía,Boca Juniors
+2013-2014,QUINTETO IDEAL,Facundo Campazzo,Peñarol(Mar del Plata)
+2013-2014,QUINTETO IDEAL,Paolo Quinteros,Regatas(Corrientes)
+2013-2014,QUINTETO IDEAL,Walter Herrmann,Atenas(Córdoba)
+2013-2014,QUINTETO IDEAL,Leonardo Gutiérrez,Peñarol(Mar del Plata)
+2013-2014,QUINTETO IDEAL,Sam Clancy,Gimnasia(Comodoro Rivadavia)
+2013-2014,REVELACIÓN,Matías Bortolín,Regatas(Corrientes)
+2013-2014,MAYOR PROGRESO,Fernando Martina,Regatas(Corrientes)
+2013-2014,ENTRENADOR,Nicolás Casalanguida,Regatas(Corrientes)
+2013-2014,ARBITRO,Fernando Sampietro,-
+2013-2014,DIRIGENCIA,-,Regatas(Corrientes)
+2014-2015,MVP SERIE REGULAR,Nicolás Aguirre,Quimsa(Santiago del Estero)
+2014-2015,MVP FINAL,Robert Battle,Quimsa(Santiago del Estero)
+2014-2015,EXTRANJERO,Sam Clancy,Gimnasia(Comodoro Rivadavia)
+2014-2015,SEXTO HOMBRE,Nicolás Brussino,Regatas(Corrientes)
+2014-2015,QUINTETO IDEAL,Nicolás Aguirre,Quimsa(Santiago del Estero)
+2014-2015,QUINTETO IDEAL,Walter Baxley,Quilmes(Mar del Plata)
+2014-2015,QUINTETO IDEAL,Federico Aguerre,Gimnasia(Comodoro Rivadavia)
+2014-2015,QUINTETO IDEAL,Jeremiah Wood,San Martín(Corrientes)
+2014-2015,QUINTETO IDEAL,Sam Clancy,Gimnasia(Comodoro Rivadavia)
+2014-2015,REVELACIÓN,Juan Pablo Vaulet,Bahía Basket
+2014-2015,MAYOR PROGRESO,Gabriel Deck,Quimsa(Santiago del Estero)
+2014-2015,ENTRENADOR,Silvio Santander,Quimsa(Santiago del Estero)
+2014-2015,ARBITRO,Fernando Sampietro,-
+2015-2016,MVP SERIE REGULAR,Justin Williams,Olímpico(La Banda)
+2015-2016,MVP FINAL,Walter Herrmann,San Lorenzo
+2015-2016,EXTRANJERO,Justin Williams,Olímpico(La Banda)
+2015-2016,SEXTO HOMBRE,Mauro Cosolito,Olímpico(La Banda)
+2015-2016,QUINTETO IDEAL,Maximiliano Stanic,Olímpico(La Banda)
+2015-2016,QUINTETO IDEAL,Walter Baxley,Quilmes(Mar del Plata)
+2015-2016,QUINTETO IDEAL,Federico Aguerre,Gimnasia(Comodoro Rivadavia)
+2015-2016,QUINTETO IDEAL,Walter Herrmann,San Lorenzo
+2015-2016,QUINTETO IDEAL,Justin Williams,Olímpico(La Banda)
+2015-2016,REVELACIÓN,Pablo Bertone,Lanús
+2015-2016,MAYOR PROGRESO,Lucio Redivo,Bahía Basket
+2015-2016,ENTRENADOR,Fernando Duró,Olímpico(La Banda)
+2015-2016,ARBITRO,Fernando Sampietro,-
+2016-2017,MVP SERIE REGULAR,Dar Tucker,Estudiantes(Concordia)
+2016-2017,MVP FINAL,Gabriel Deck,San Lorenzo
+2016-2017,EXTRANJERO,Dar Tucker,Estudiantes(Concordia)
+2016-2017,NACIONAL,Gabriel Deck,San Lorenzo
+2016-2017,SEXTO HOMBRE,José Vildoza,Libertad(Sunchales)
+2016-2017,QUINTETO IDEAL,Franco Balbi,Ferro Carril Oeste
+2016-2017,QUINTETO IDEAL,Dar Tucker,Estudiantes(Concordia)
+2016-2017,QUINTETO IDEAL,Marcos Mata,San Lorenzo
+2016-2017,QUINTETO IDEAL,Gabriel Deck,San Lorenzo
+2016-2017,QUINTETO IDEAL,Javier Justiz Ferrer,Estudiantes(Concordia)
+2016-2017,REVELACIÓN,Mateo Chiarini,Atenas(Córdoba)
+2016-2017,MAYOR PROGRESO,Eric Flor,Quilmes(Mar del Plata)
+2016-2017,ENTRENADOR,Hernán Laginestra,Estudiantes(Concordia)
+2016-2017,ARBITRO,Fabricio Vito,-
+2017-2018,MVP SERIE REGULAR,Gabriel Deck,San Lorenzo
+2017-2018,MVP FINAL,Gabriel Deck,San Lorenzo
+2017-2018,EXTRANJERO,Donald Sims,Atenas(Córdoba)
+2017-2018,NACIONAL,Gabriel Deck,San Lorenzo
+2017-2018,U23,Gabriel Deck,San Lorenzo
+2017-2018,SEXTO HOMBRE,Justin Keenan,San Martín(Corrientes)
+2017-2018,QUINTETO IDEAL,Donald Sims,Atenas(Córdoba)
+2017-2018,QUINTETO IDEAL,Dwayne Davis,Instituto(Córdoba)
+2017-2018,QUINTETO IDEAL,Marcos Mata,San Lorenzo
+2017-2018,QUINTETO IDEAL,Gabriel Deck,San Lorenzo
+2017-2018,QUINTETO IDEAL,Jerome Meyinsse,Atenas(Córdoba)
+2017-2018,REVELACIÓN,Fernando Zurbriggen,Obras Sanitarias
+2017-2018,MAYOR PROGRESO,Jonathan Maldonado,La Unión(Formosa)
+2017-2018,ENTRENADOR,Sebastián González,San Martín(Corrientes)
+2017-2018,ARBITRO,Fabricio Vito,-
+2018-2019,MVP SERIE REGULAR,Marcos Mata,San Lorenzo
+2018-2019,MVP FINAL,Dar Tucker,San Lorenzo
+2018-2019,EXTRANJERO,Dar Tucker,San Lorenzo
+2018-2019,NACIONAL,Marcos Mata,San Lorenzo
+2018-2019,U23,José Vildoza,San Lorenzo
+2018-2019,SEXTO HOMBRE,Luciano González,Instituto(Córdoba)
+2018-2019,QUINTETO IDEAL,Pedro Barral,Obras Sanitarias
+2018-2019,QUINTETO IDEAL,Dar Tucker,San Lorenzo
+2018-2019,QUINTETO IDEAL,Marcos Mata,San Lorenzo
+2018-2019,QUINTETO IDEAL,Jasiel Rivero,Boca Juniors
+2018-2019,QUINTETO IDEAL,Eloy Vargas,Gimnasia(Comodoro Rivadavia)
+2018-2019,REVELACIÓN,Víctor Fernández,Quilmes(Mar del Plata)
+2018-2019,MAYOR PROGRESO,Agustín Cáffaro,Libertad(Sunchales)
+2018-2019,ENTRENADOR,Gonzalo García,San Lorenzo
+2018-2019,ARBITRO,Fabricio Vito,-
+2020-2021,MVP SERIE REGULAR,Fernando Zurbriggen,Obras Sanitarias
+2020-2021,MVP FINAL,José Vildoza,San Lorenzo
+2020-2021,EXTRANJERO,Kelsey Barlow,Hispano Americano(Río Gallegos)
+2020-2021,NACIONAL,Fernando Zurbriggen,Obras Sanitarias
+2020-2021,U23,Fernando Zurbriggen,Obras Sanitarias
+2020-2021,SEXTO HOMBRE,Manuel Buendía,Boca Juniors
+2020-2021,QUINTETO IDEAL,Fernando Zurbriggen,Obras Sanitarias
+2020-2021,QUINTETO IDEAL,Kelsey Barlow,Hispano Americano(Río Gallegos)
+2020-2021,QUINTETO IDEAL,Brandon Robinson,Quimsa(Santiago del Estero)
+2020-2021,QUINTETO IDEAL,Mariano Fierro,Comunicaciones(Mercedes)
+2020-2021,QUINTETO IDEAL,Tayavek Gallizzi,Regatas(Corrientes)
+2020-2021,REVELACIÓN,Franco Pennacchiotti,Peñarol(Mar del Plata)
+2020-2021,MAYOR PROGRESO,Matías Solanas,San Martín(Corrientes)
+2020-2021,ENTRENADOR,Sebastián González,Quimsa(Santiago del Estero)
+2020-2021,ARBITRO,Fabricio Vito,-
+2021-2022,MVP SERIE REGULAR,Eric Anderson,Quimsa(Santiago del Estero)
+2021-2022,MVP FINAL,Martín Cuello,Instituto(Córdoba)
+2021-2022,EXTRANJERO,Eric Anderson,Quimsa(Santiago del Estero)
+2021-2022,NACIONAL,Nicolás Romano,Instituto(Córdoba)
+2021-2022,U23,Franco Baralle,Quimsa(Santiago del Estero)
+2021-2022,SEXTO HOMBRE,Joaquín Valinotti,Peñarol(Mar del Plata)
+2021-2022,QUINTETO IDEAL,Franco Baralle,Quimsa(Santiago del Estero)
+2021-2022,QUINTETO IDEAL,Melvin Johnson,Oberá TC(Misiones)
+2021-2022,QUINTETO IDEAL,Sebastián Vega,Gimnasia(Comodoro Rivadavia)
+2021-2022,QUINTETO IDEAL,Nicolás Romano,Instituto(Córdoba)
+2021-2022,QUINTETO IDEAL,Eric Anderson,Quimsa(Santiago del Estero)
+2021-2022,REVELACIÓN,Andrés Jaime,Unión(Santa Fe)
+2021-2022,MAYOR PROGRESO,Bruno Sansimoni,Peñarol(Mar del Plata)
+2021-2022,ENTRENADOR,Sebastián González,Quimsa(Santiago del Estero)
+2021-2022,ENTRENADOR,Leandro Ramella,Peñarol(Mar del Plata)
+2021-2022,ARBITRO,Fabricio Vito,-
+2022-2023,MVP SERIE REGULAR,Yoanki Mencia,Gimnasia(Comodoro Rivadavia)
+2022-2023,MVP FINAL,Eric Anderson,Quimsa(Santiago del Estero)
+2022-2023,EXTRANJERO,Yoanki Mencia,Gimnasia(Comodoro Rivadavia)
+2022-2023,NACIONAL,Leonel Schattmann,Boca Juniors
+2022-2023,U23,Franco Baralle,Quimsa(Santiago del Estero)
+2022-2023,SEXTO HOMBRE,Víctor Fernández,Platense
+2022-2023,QUINTETO IDEAL,Franco Balbi,Boca Juniors
+2022-2023,QUINTETO IDEAL,Leonel Schattmann,Boca Juniors
+2022-2023,QUINTETO IDEAL,Thomas Cooper,La Unión(Formosa)
+2022-2023,QUINTETO IDEAL,Yoanki Mencia,Gimnasia(Comodoro Rivadavia)
+2022-2023,QUINTETO IDEAL,Tayavek Gallizzi,Instituto(Córdoba)
+2022-2023,REVELACIÓN,Salvador Giletto,Independiente(Oliva)
+2022-2023,MAYOR PROGRESO,Enzo Filipetti,Argentino(Junín)
+2022-2023,ENTRENADOR,Lucas Victoriano,Instituto(Córdoba)
+2022-2023,ARBITRO,Fabricio Vito,-
+2023-2024,MVP SERIE REGULAR,Brandon Robinson,Quimsa(Santiago del Estero)
+2023-2024,MVP FINAL,José Vildoza,Boca Juniors
+2023-2024,EXTRANJERO,Brandon Robinson,Quimsa(Santiago del Estero)
+2023-2024,NACIONAL,Fabián Ramírez Barrios,Quimsa(Santiago del Estero)
+2023-2024,U23,Alex Negrete,Olímpico(La Banda)
+2023-2024,SEXTO HOMBRE,Bautista Lugarini,Instituto(Córdoba)
+2023-2024,DEFENSOR,Bryan Carabalí,San Martín(Corrientes)
+2023-2024,DEFENSOR,Gastón García,San Martín(Corrientes)
+2023-2024,QUINTETO IDEAL,José Vildoza,Boca Juniors
+2023-2024,QUINTETO IDEAL,Andre Spight,Obras Sanitarias
+2023-2024,QUINTETO IDEAL,Brandon Robinson,Quimsa(Santiago del Estero)
+2023-2024,QUINTETO IDEAL,Fabián Ramírez Barrios,Quimsa(Santiago del Estero)
+2023-2024,QUINTETO IDEAL,Tayavek Gallizzi,Quimsa(Santiago del Estero)
+2023-2024,REVELACIÓN,Lucas Andújar,Zárate Basket
+2023-2024,MAYOR PROGRESO,Joaquín Valinotti,Peñarol(Mar del Plata)
+2023-2024,ENTRENADOR,Leandro Ramella,Quimsa(Santiago del Estero)
+2023-2024,ARBITRO,Fabricio Vito,-
+2024-2025,MVP SERIE REGULAR,José Vildoza,Boca Juniors
+2024-2025,MVP FINAL,José Vildoza,Boca Juniors
+2024-2025,NACIONAL,José Vildoza,Boca Juniors
+2024-2025,EXTRANJERO,Chris Clarke,Obras Sanitarias
+2024-2025,U23,Alex Negrete,Instituto(Córdoba)
+2024-2025,SEXTO HOMBRE,Juan Pablo Corbalán,Riachuelo(La Rioja)
+2024-2025,DEFENSOR,Gastón García,San Martín(Corrientes)
+2024-2025,QUINTETO IDEAL,José Vildoza,Boca Juniors
+2024-2025,QUINTETO IDEAL,Agustín Brocal,Oberá TC(Misiones)
+2024-2025,QUINTETO IDEAL,Agustín Barreiro,Oberá TC(Misiones)
+2024-2025,QUINTETO IDEAL,Chris Clarke,Obras Sanitarias
+2024-2025,QUINTETO IDEAL,Al Thornton,Peñarol(Mar del Plata)
+2024-2025,REVELACIÓN,Jano Martínez,Ferro Carril Oeste
+2024-2025,MAYOR PROGRESO,Alex Negrete,Instituto(Córdoba)
+2024-2025,ENTRENADOR,Fabio Demti,Oberá TC(Misiones)
+2024-2025,ARBITRO,Fabricio Vito,-

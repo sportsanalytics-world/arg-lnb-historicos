@@ -1,0 +1,147 @@
+{
+  "dir": "out/sheets",
+  "files": [
+    {
+      "path": "out/sheets/camisetas_retiradas_por_club.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "204eda3175e4e5cfafbdf4a142f93a3c2c64826629b19c707b1a76b23ad24536",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/campeones_por_anio.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "2a345acd5238b3cf6cb4342a1e6208779e90c3fdf0c6ae945c050afc7177c6e4",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/entrenadores_temporadas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "aef4efbb8173c6ce2ac7cf8f5a0270cbe87c70a2ec57b1ca67c6e5d39fce0a4c",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 2
+    },
+    {
+      "path": "out/sheets/equipos_participaciones.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "5e475f2dfcc1ad159376894f003bc50afbe42d52a2a9ee1b6a7d409acab72e91",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/estadisticas_local_visitante_por_equipo.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "13c17777592d9533bd7e924320e49e2b0f40b8e1a65da54cec73e31a474ee2ea",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/lnb_jugadores_temporadas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "e0e58a4dce578de98945ae9303a51c550974a71b925aee11831e6f706b41cccf",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/mas_camisetas_por_jugador_original.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "68921d66fcdf79a863e3fd1622947d42ad37a60af9ab87cab428f4d46e266687",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/premios_jugadores_original.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "e2fd9313e7d47614a285f1dfc3ed502faa91dec51df54c374f2de0d6b20f9a78",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/premios_lnb_por_anio.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "ad7cc91e6c90cdb88371330cb2facb65f5160b11e679528a34822ad584ca74cd",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/resultados_lnb_1.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "84529b14cffa2287a76809d26665e35fc32bf168c76ac5b5fd5e515d008e220e",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/resultados_lnb_2.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "53294973ea6c22434905129ef3d5abf18ed344388b851ce2bf76d14891cab32c",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/resultados_torneos_copas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "b676e62a736a7d285f40a8c9cb8eb843c44417aa712d338356f5718372ba49ce",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/titulos_por_jugador_original.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "9a3321050fc31e83df77a1041164f9b277769b5f7bda4a76bdccd35a7b3a859b",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/sheets/tna_jugadores_temporadas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "dc937e41fa9460b5fe8f8c05360b429e026b54ac952854c042ef1c0cf303c64f",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    }
+  ],
+  "ok": true,
+  "identical_files": []
+}

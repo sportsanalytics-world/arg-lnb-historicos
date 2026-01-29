@@ -1,0 +1,137 @@
+{
+  "dir": "out/notebooklm",
+  "files": [
+    {
+      "path": "out/notebooklm/camisetas_retiradas_por_club.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "204eda3175e4e5cfafbdf4a142f93a3c2c64826629b19c707b1a76b23ad24536",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/campeones_por_anio.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "2a345acd5238b3cf6cb4342a1e6208779e90c3fdf0c6ae945c050afc7177c6e4",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/entrenadores_temporadas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "865f2e6ea5d6fb586d28702c0d8429df695745ed36c9044505c176589fbb45d9",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/equipos_participaciones.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "5e475f2dfcc1ad159376894f003bc50afbe42d52a2a9ee1b6a7d409acab72e91",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/estadisticas_local_visitante_por_equipo.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "13c17777592d9533bd7e924320e49e2b0f40b8e1a65da54cec73e31a474ee2ea",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/lnb_jugadores_temporadas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "e0e58a4dce578de98945ae9303a51c550974a71b925aee11831e6f706b41cccf",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/mas_camisetas_por_jugador.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "5ced1fd25217850295c66ed6e8d58490d52e169197ded93ace78bd27761e9bef",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/premios_jugadores.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "64eeddaae071232c377e84eb311348edc6cfdcc0b8b276b0d1d96dcc466f3f0f",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/premios_lnb_por_anio.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "ad7cc91e6c90cdb88371330cb2facb65f5160b11e679528a34822ad584ca74cd",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/resultados_lnb.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "11d8a8f9df19a9d48a82e9e178a783a6ec0adec9e38b032384434c33887007b9",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/resultados_torneos_copas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "b676e62a736a7d285f40a8c9cb8eb843c44417aa712d338356f5718372ba49ce",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/titulos_por_jugador.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "22700a9ff60b6929dbcece1afd9d26efdd50f05c2df3b6ea2ddf9e692674972a",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    },
+    {
+      "path": "out/notebooklm/tna_jugadores_temporadas.csv",
+      "ok": true,
+      "has_nul": false,
+      "empty_lines": 0,
+      "sha256": "dc937e41fa9460b5fe8f8c05360b429e026b54ac952854c042ef1c0cf303c64f",
+      "bad_rows_count": 0,
+      "bad_rows_sample": [],
+      "duplicate_rows_count": 0
+    }
+  ],
+  "ok": true,
+  "identical_files": []
+}

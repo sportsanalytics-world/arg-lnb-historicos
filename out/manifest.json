@@ -1,0 +1,219 @@
+[
+  {
+    "type": "sheet",
+    "sheet": "Campeones",
+    "path": "out/sheets/campeones_por_anio.csv",
+    "rows": 140,
+    "cols": 6
+  },
+  {
+    "type": "bundle",
+    "sheet": "Campeones",
+    "path": "out/notebooklm/campeones_por_anio.csv",
+    "rows": 140,
+    "cols": 6
+  },
+  {
+    "type": "sheet",
+    "sheet": "Jug-Campeones",
+    "path": "out/sheets/titulos_por_jugador_original.csv",
+    "rows": 427,
+    "cols": 12
+  },
+  {
+    "type": "bundle",
+    "sheet": "Jug-Campeones",
+    "path": "out/notebooklm/titulos_por_jugador.csv",
+    "rows": 624,
+    "cols": 5
+  },
+  {
+    "type": "sheet",
+    "sheet": "Presencias",
+    "path": "out/sheets/equipos_participaciones.csv",
+    "rows": 2368,
+    "cols": 4
+  },
+  {
+    "type": "bundle",
+    "sheet": "Presencias",
+    "path": "out/notebooklm/equipos_participaciones.csv",
+    "rows": 2368,
+    "cols": 4
+  },
+  {
+    "type": "sheet",
+    "sheet": "LNB",
+    "path": "out/sheets/lnb_jugadores_temporadas.csv",
+    "rows": 11355,
+    "cols": 22
+  },
+  {
+    "type": "bundle",
+    "sheet": "LNB",
+    "path": "out/notebooklm/lnb_jugadores_temporadas.csv",
+    "rows": 11355,
+    "cols": 22
+  },
+  {
+    "type": "sheet",
+    "sheet": "TNA",
+    "path": "out/sheets/tna_jugadores_temporadas.csv",
+    "rows": 10804,
+    "cols": 18
+  },
+  {
+    "type": "bundle",
+    "sheet": "TNA",
+    "path": "out/notebooklm/tna_jugadores_temporadas.csv",
+    "rows": 10804,
+    "cols": 18
+  },
+  {
+    "type": "sheet",
+    "sheet": "DT",
+    "path": "out/sheets/entrenadores_temporadas.csv",
+    "rows": 715,
+    "cols": 5
+  },
+  {
+    "type": "bundle",
+    "sheet": "DT",
+    "path": "out/notebooklm/entrenadores_temporadas.csv",
+    "rows": 713,
+    "cols": 5
+  },
+  {
+    "type": "sheet",
+    "sheet": "Resultados",
+    "path": "out/sheets/resultados_lnb_1.csv",
+    "rows": 16195,
+    "cols": 9
+  },
+  {
+    "type": "sheet",
+    "sheet": "Resultados Torneos",
+    "path": "out/sheets/resultados_torneos_copas.csv",
+    "rows": 211,
+    "cols": 9
+  },
+  {
+    "type": "bundle",
+    "sheet": "Resultados Torneos",
+    "path": "out/notebooklm/resultados_torneos_copas.csv",
+    "rows": 211,
+    "cols": 9
+  },
+  {
+    "type": "sheet",
+    "sheet": "Camisetas Retiradas",
+    "path": "out/sheets/camisetas_retiradas_por_club.csv",
+    "rows": 13,
+    "cols": 3
+  },
+  {
+    "type": "bundle",
+    "sheet": "Camisetas Retiradas",
+    "path": "out/notebooklm/camisetas_retiradas_por_club.csv",
+    "rows": 13,
+    "cols": 3
+  },
+  {
+    "type": "sheet",
+    "sheet": "Premios LNB",
+    "path": "out/sheets/premios_lnb_por_anio.csv",
+    "rows": 412,
+    "cols": 4
+  },
+  {
+    "type": "bundle",
+    "sheet": "Premios LNB",
+    "path": "out/notebooklm/premios_lnb_por_anio.csv",
+    "rows": 412,
+    "cols": 4
+  },
+  {
+    "type": "sheet",
+    "sheet": "Hoja2",
+    "path": "out/sheets/premios_jugadores_original.csv",
+    "rows": 200,
+    "cols": 13
+  },
+  {
+    "type": "bundle",
+    "sheet": "Hoja2",
+    "path": "out/notebooklm/premios_jugadores.csv",
+    "rows": 292,
+    "cols": 4
+  },
+  {
+    "type": "sheet",
+    "sheet": "MAS CAMISETAS",
+    "path": "out/sheets/mas_camisetas_por_jugador_original.csv",
+    "rows": 24,
+    "cols": 5
+  },
+  {
+    "type": "bundle",
+    "sheet": "MAS CAMISETAS",
+    "path": "out/notebooklm/mas_camisetas_por_jugador.csv",
+    "rows": 75,
+    "cols": 3
+  },
+  {
+    "type": "sheet",
+    "sheet": "Resultados (2)",
+    "path": "out/sheets/resultados_lnb_2.csv",
+    "rows": 15765,
+    "cols": 9
+  },
+  {
+    "type": "sheet",
+    "sheet": "Hoja1",
+    "path": "out/sheets/estadisticas_local_visitante_por_equipo.csv",
+    "rows": 74,
+    "cols": 11
+  },
+  {
+    "type": "bundle",
+    "sheet": "Hoja1",
+    "path": "out/notebooklm/estadisticas_local_visitante_por_equipo.csv",
+    "rows": 74,
+    "cols": 11
+  },
+  {
+    "type": "normalized",
+    "sheet": "Resultados*",
+    "path": "out/normalized/resultados_lnb.csv",
+    "rows": 17006,
+    "cols": 9
+  },
+  {
+    "type": "bundle",
+    "sheet": "Resultados*",
+    "path": "out/notebooklm/resultados_lnb.csv",
+    "rows": 17006,
+    "cols": 10
+  },
+  {
+    "type": "normalized",
+    "sheet": "",
+    "path": "out/normalized/jug_campeones_long.csv",
+    "rows": 624,
+    "cols": 5
+  },
+  {
+    "type": "normalized",
+    "sheet": "",
+    "path": "out/normalized/premios_hoja2_long.csv",
+    "rows": 292,
+    "cols": 4
+  },
+  {
+    "type": "normalized",
+    "sheet": "",
+    "path": "out/normalized/mas_camisetas_long.csv",
+    "rows": 75,
+    "cols": 3
+  }
+]
